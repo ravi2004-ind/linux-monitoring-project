@@ -1,0 +1,6 @@
+logs/
+backups/
+*.log
+.env
+.aws/
+__pycache__/
